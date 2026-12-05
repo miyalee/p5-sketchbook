@@ -1,13 +1,36 @@
-# Interactive Media — A1 Sketch Series
+# Interactive Media — p5.js Sketchbook
 
-some p5.js sketches made for **Interactive Media** at **UTS**, August–October 2026.
-Each one takes a single interaction: click, tap, drag, voice, etc.
+p5.js work made for **Interactive Media** at **UTS**, August–October 2026: a final project, and a series of weekly
+sketches that each take a single interaction: click, tap, drag, voice, etc.
 
 ### [View the code — github.com/miyalee/p5-sketchbook](https://github.com/miyalee/p5-sketchbook)
 
 ---
 
-## The works
+## Final project
+
+<a href="https://miyalee.github.io/p5-sketchbook/A2B_WaterPlanet/"><img src="A2B_WaterPlanet/media/version2.png" width="780"></a>
+
+### [Water Planet](https://github.com/miyalee/p5-sketchbook/tree/main/A2B_WaterPlanet) · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A2B_WaterPlanet/)
+
+**23–27 Oct 2026** · *drag · click · scroll · panel* · p5.js 2.x, WebGL, p5.strands
+
+A 3D planet made entirely of water, with a glowing energy core inside, turning slowly in space. You shape its
+ecosystem by arranging ice floes, tornadoes and schools of fish on it, and fine-tune everything from the waves to
+the elements in a live settings panel. Inspired by the space exploration game *Outer Wilds*.
+
+- **Water on the GPU** — a p5.strands shader layers flowing 3D noise for every point and every pixel, so the waves
+  keep moving and the surface stays sharp however close you zoom.
+- **A see-through planet** — face culling draws the planet in halves, with the core and the elements layered in
+  between, so you can see right through it from the front.
+- **Models built from triangles** — ice floes, spiral tornado strokes and fish bodies are all meshes built once and
+  reused every frame.
+- **Direct interaction in 3D** — the pointer becomes a ray through the camera, so any element can be picked, moved,
+  resized or deleted from any angle.
+
+---
+
+## Weekly sketches
 
 | | |
 | --- | --- |
@@ -18,7 +41,6 @@ Each one takes a single interaction: click, tap, drag, voice, etc.
 | <img src="A1E_CatsInTheDark/media/version2.png" width="380"> | **[A1E — Cats in the Dark](https://github.com/miyalee/p5-sketchbook/tree/main/A1E_CatsInTheDark)** · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A1E_CatsInTheDark/)<br>**15–18 Sep 2026** · *microphone*<br><br>Twenty cats asleep in a dark room. Speak and their eyes open one by one, like little lasers coming on across the floor. Duration wakes them, not volume — the room responds to sustained presence, not to a shout. |
 | <img src="A1F_Tornado/media/version1.png" width="380"> | **[A1F — Tornado](https://github.com/miyalee/p5-sketchbook/tree/main/A1F_Tornado)** · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A1F_Tornado/)<br>**30 Sep – 3 Oct 2026** · *drag · panel*<br><br>A cartoon tornado in 3D, thirty stacked rings that spin, swell and sway, fading from earth brown at the tip to storm grey at the top. Drag to walk around it; a live panel reshapes the tornado, its colours and its spin while it runs. |
 | <img src="A1G_PhotoPixelator/media/version1.png" width="380"> | **[A1G — Photo Pixelator](https://github.com/miyalee/p5-sketchbook/tree/main/A1G_PhotoPixelator)** · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A1G_PhotoPixelator/)<br>**5–6 Oct 2026** · *slider · hover*<br><br>A portrait rebuilt from blocks of colour. Slide to make the blocks finer or coarser, and hover over the photo to read the exact colour of the block under the cursor. |
-| <img src="A2B_WaterPlanet/media/version1.png" width="380"> | **[A2B — Water Planet](https://github.com/miyalee/p5-sketchbook/tree/main/A2B_WaterPlanet)** · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A2B_WaterPlanet/)<br>**23–27 Oct 2026** · *drag · click · scroll · panel*<br><br>A planet made entirely of water, turning slowly in space. Drag ice floes, tornadoes and schools of fish onto it, then move, resize or remove them. The waves are drawn on the graphics card, so the water stays sharp however close you zoom, and the fish glow through it from inside. |
 
 ---
 

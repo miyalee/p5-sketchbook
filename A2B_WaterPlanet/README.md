@@ -1,6 +1,6 @@
 # Water Planet
 
-**A2B** · Interactive Media, UTS · 23–27 October 2026
+**Final project** · Interactive Media, UTS · 23–27 October 2026
 
 A planet made entirely of water, turning slowly in space. Drag ice floes, tornadoes and schools of fish onto it
 from the palette on the left, then pick them up, move them, resize them or take them away.

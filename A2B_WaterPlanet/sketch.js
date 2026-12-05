@@ -1,5 +1,5 @@
 /**
- * A2B — Water Planet
+ * Final project — Water Planet
  * Concept: A big 3D planet made of water, with a bumpy surface that flows over time and a water core inside.
  * Ice floes, tornadoes and schools of fish are dragged onto it from the palette on the left.
  * Inspiration: Generative Landscape – Lonely Planets and Fractional Noise Mountains
