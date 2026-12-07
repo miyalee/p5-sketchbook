@@ -1,6 +1,6 @@
 # Interactive Media — p5.js Sketchbook
 
-p5.js work made for **Interactive Media** at **UTS**, August–October 2026: a final project, and a series of weekly
+p5.js work made for **Interactive Media** at **UTS**, August–November 2026: a final project, and a series of weekly
 sketches that each take a single interaction: click, tap, drag, voice, etc.
 
 ### [View the code — github.com/miyalee/p5-sketchbook](https://github.com/miyalee/p5-sketchbook)
@@ -13,7 +13,7 @@ sketches that each take a single interaction: click, tap, drag, voice, etc.
 
 ### [Water Planet](https://github.com/miyalee/p5-sketchbook/tree/main/A2B_WaterPlanet) · [▶ Run live](https://miyalee.github.io/p5-sketchbook/A2B_WaterPlanet/)
 
-**23–27 Oct 2026** · *drag · click · scroll · panel* · p5.js 2.x, WebGL, p5.strands
+**23 Oct – 13 Nov 2026** · *drag · click · scroll · panel* · p5.js 2.x, WebGL, p5.strands
 
 A 3D planet made entirely of water, with a glowing energy core inside, turning slowly in space. You shape its
 ecosystem by arranging ice floes, tornadoes and schools of fish on it, and fine-tune everything from the waves to
